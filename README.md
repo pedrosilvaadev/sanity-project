@@ -1,6 +1,8 @@
 # Sanity Studio - Cake Shop
 
 Sanity Studio used to manage data for the cake shop e-commerce.
+<img width="1495" height="1005" alt="image" src="https://github.com/user-attachments/assets/02a537c0-c020-48be-96c6-22b3982ee697" />
+
 
 ## Overview
 
