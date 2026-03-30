@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 40 45% 97%;
+  --foreground: 24 30% 15%;
+  --card: 0 0% 100%;
+  --card-foreground: 24 30% 15%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 24 30% 15%;
+  --primary: 16 71% 40%;
+  --primary-foreground: 40 45% 97%;
+  --secondary: 33 73% 92%;
+  --secondary-foreground: 20 35% 20%;
+  --muted: 35 30% 92%;
+  --muted-foreground: 24 12% 35%;
+  --accent: 19 72% 90%;
+  --accent-foreground: 20 40% 22%;
+  --destructive: 0 74% 42%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 26 30% 84%;
+  --input: 26 30% 84%;
+  --ring: 16 71% 40%;
+}
+
+* {
+  @apply border-border;
+}
+
+body {
+  font-family: var(--font-body), sans-serif;
+  background:
+    radial-gradient(circle at top right, rgba(210, 129, 80, 0.18), transparent 38%),
+    radial-gradient(circle at bottom left, rgba(233, 186, 107, 0.18), transparent 42%),
+    hsl(var(--background));
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading), serif;
+}
